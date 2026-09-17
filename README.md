@@ -23,7 +23,7 @@ Full-stack developer chasing a Summer 2027 SWE internship. I like shipping real,
 ### Tech Stack
 
 ```
-Languages:    Java · Python · JavaScript · SQL · HTML · CSS
+Languages:    Java · Python · JavaScript · SQL · HTML · CSS · C
 Frameworks:   React · Node.js · Express · Tailwind CSS
 Testing/CI:   Jest · JUnit · GitHub Actions
 Tools:        Git · GitHub · PostgreSQL · Vite · VS Code · Command Line
